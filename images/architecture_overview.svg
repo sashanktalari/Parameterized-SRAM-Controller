@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8fafc" rx="8"/>
+<text x="480" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Advanced Parameterized SRAM Controller — Integrated RTL Hierarchy</text>
+<rect x="20" y="60" width="150" height="320" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="95" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1">Host / Driver</text>
+<text x="95" y="135" text-anchor="middle" font-size="10.5" fill="#0f172a">cmd_valid / ready</text>
+<text x="95" y="150" text-anchor="middle" font-size="10" fill="#475569">is_write, addr, len</text>
+<text x="95" y="205" text-anchor="middle" font-size="10.5" fill="#0f172a">wr_data_valid / ready</text>
+<text x="95" y="220" text-anchor="middle" font-size="10" fill="#475569">wr_data, wr_strb</text>
+<text x="95" y="285" text-anchor="middle" font-size="10.5" fill="#0f172a">rd_data_valid / ready</text>
+<text x="95" y="300" text-anchor="middle" font-size="10" fill="#475569">rd_data</text>
+<text x="95" y="350" text-anchor="middle" font-size="10.5" fill="#0f172a">busy, burst_done,</text>
+<text x="95" y="365" text-anchor="middle" font-size="10" fill="#475569">burst_error, err_code</text>
+<rect x="210" y="55" width="530" height="335" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="2.2" stroke-dasharray="6,3"/>
+<text x="475" y="77" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">sram_controller_top (Synthesizable Verilog-2001)</text>
+<rect x="235" y="98" width="165" height="90" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.8"/>
+<text x="317" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#5b21b6">u_burst</text>
+<text x="317" y="138" text-anchor="middle" font-size="10.5" fill="#1e293b">burst_engine (Stage 5)</text>
+<text x="317" y="155" text-anchor="middle" font-size="9.5" fill="#475569">Range/Len Check, Addr Gen</text>
+<text x="317" y="170" text-anchor="middle" font-size="9.5" fill="#475569">Beat Counter, AXI-Safe VALID</text>
+<rect x="235" y="205" width="165" height="72" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+<text x="317" y="227" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">u_wr_fifo</text>
+<text x="317" y="243" text-anchor="middle" font-size="10.5" fill="#1e293b">sync_fifo (Stage 3)</text>
+<text x="317" y="259" text-anchor="middle" font-size="9.5" fill="#475569">Packs {wr_strb, wr_data}</text>
+<rect x="235" y="295" width="165" height="72" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+<text x="317" y="317" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">u_rd_fifo</text>
+<text x="317" y="333" text-anchor="middle" font-size="10.5" fill="#1e293b">sync_fifo (Stage 3)</text>
+<text x="317" y="349" text-anchor="middle" font-size="9.5" fill="#475569">Sync rd_data + rd_out_valid_r</text>
+<rect x="465" y="140" width="245" height="190" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="587" y="168" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">u_fsm</text>
+<text x="587" y="186" text-anchor="middle" font-size="11" fill="#1e293b">sram_controller_fsm (Stage 4)</text>
+<text x="587" y="210" text-anchor="middle" font-size="10" fill="#334155">8-State Single-Beat FSM</text>
+<text x="587" y="228" text-anchor="middle" font-size="10" fill="#334155">Arbiter: RR / RD-Prio / WR-Prio</text>
+<text x="587" y="246" text-anchor="middle" font-size="10" fill="#334155">Write FIFO Pop Coordination</text>
+<text x="587" y="264" text-anchor="middle" font-size="10" fill="#334155">Read Space Check (!rd_fifo_full)</text>
+<text x="587" y="282" text-anchor="middle" font-size="10" fill="#334155">READ_LATENCY Timeout Guard</text>
+<text x="587" y="300" text-anchor="middle" font-size="10" fill="#334155">1-Cycle Error / Done Pulses</text>
+<rect x="780" y="100" width="160" height="260" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<text x="860" y="130" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">External SRAM</text>
+<text x="860" y="148" text-anchor="middle" font-size="10.5" fill="#1e293b">sram_model (Stage 2)</text>
+<text x="860" y="175" text-anchor="middle" font-size="9.5" fill="#475569">Single-Port Sync</text>
+<text x="860" y="191" text-anchor="middle" font-size="9.5" fill="#475569">Byte-Enable Writes</text>
+<text x="860" y="207" text-anchor="middle" font-size="9.5" fill="#475569">READ_LATENCY Pipeline</text>
+<text x="860" y="223" text-anchor="middle" font-size="9.5" fill="#475569">addr_err Detection</text>
+<text x="860" y="330" text-anchor="middle" font-size="9.5" font-style="italic" fill="#64748b">Kept strictly OUTSIDE</text>
+<text x="860" y="344" text-anchor="middle" font-size="9.5" font-style="italic" fill="#64748b">sram_controller_top</text>
+<line x1="170" y1="142" x2="233" y2="142" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="170" y1="212" x2="233" y2="212" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="235" y1="330" x2="172" y2="330" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="317" y1="188" x2="317" y2="203" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="400" y1="160" x2="463" y2="160" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)" marker-start="url(#arr)"/>
+<line x1="400" y1="241" x2="463" y2="241" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="465" y1="312" x2="402" y2="312" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="710" y1="200" x2="778" y2="200" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="744" y="191" text-anchor="middle" font-size="8.5" fill="#334155">cs/we/re</text>
+<text x="744" y="214" text-anchor="middle" font-size="8.5" fill="#334155">addr/be/wd</text>
+<line x1="780" y1="275" x2="712" y2="275" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="745" y="266" text-anchor="middle" font-size="8.5" fill="#334155">rdata/rval</text>
+<text x="745" y="290" text-anchor="middle" font-size="8.5" fill="#334155">addr_err</text>
+</svg>

@@ -1,0 +1,49 @@
+﻿{
+    "stage":  "Stage 5 - Burst Transaction Engine",
+    "timestamp":  "2026-12-24T21:22:14.1438735+05:30",
+    "total_tests":  860,
+    "total_passed":  860,
+    "total_failed":  0,
+    "overall":  "PASS",
+    "configs":  [
+                    {
+                        "config":  "CFG_DEFAULT_LAT1",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  281,
+                        "passed":  281,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "perf":  "PERF | WR1=6cyc RD1=8cyc | WR16=66cyc (4.12 cyc/beat) | RD16=83cyc (5.19 cyc/beat) | RD16_BP=86cyc (5.38 cyc/beat)",
+                        "vcd_path":  "simulation/waveforms/burst_engine_cfg_default.vcd",
+                        "vcd_bytes":  431251
+                    },
+                    {
+                        "config":  "CFG_NONPOW2_LAT2",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  285,
+                        "passed":  285,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "perf":  "PERF | WR1=6cyc RD1=9cyc | WR16=66cyc (4.12 cyc/beat) | RD16=99cyc (6.19 cyc/beat) | RD16_BP=102cyc (6.38 cyc/beat)",
+                        "vcd_path":  "simulation/waveforms/burst_engine_cfg_nonpow2_lat2.vcd",
+                        "vcd_bytes":  378227
+                    },
+                    {
+                        "config":  "CFG_WIDE_LAT3",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  294,
+                        "passed":  294,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "perf":  "PERF | WR1=6cyc RD1=10cyc | WR16=66cyc (4.12 cyc/beat) | RD16=115cyc (7.19 cyc/beat) | RD16_BP=118cyc (7.38 cyc/beat)",
+                        "vcd_path":  "simulation/waveforms/burst_engine_cfg_wide_lat3.vcd",
+                        "vcd_bytes":  619239
+                    }
+                ]
+}

@@ -1,0 +1,58 @@
+﻿{
+    "stage":  "Stage 2 - Parameterized SRAM Memory Model",
+    "timestamp":  "2026-12-24T21:22:09.0333172+05:30",
+    "total_tests":  509,
+    "total_passed":  509,
+    "total_failed":  0,
+    "overall":  "PASS",
+    "configs":  [
+                    {
+                        "config":  "CFG_DEFAULT",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  111,
+                        "passed":  111,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_model_cfg_default.vcd",
+                        "vcd_bytes":  44625
+                    },
+                    {
+                        "config":  "CFG_SMALL_NONPOW2_LAT2",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  123,
+                        "passed":  123,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_model_cfg_small_lat2.vcd",
+                        "vcd_bytes":  39692
+                    },
+                    {
+                        "config":  "CFG_WIDE_LAT3",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  157,
+                        "passed":  157,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_model_cfg_wide_lat3.vcd",
+                        "vcd_bytes":  65141
+                    },
+                    {
+                        "config":  "CFG_INIT_HEX",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  118,
+                        "passed":  118,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_model_cfg_init_hex.vcd",
+                        "vcd_bytes":  46198
+                    }
+                ]
+}

@@ -1,0 +1,11 @@
+﻿STAGE 4 - SRAM CONTROLLER FSM & ARBITRATION REGRESSION REPORT
+Timestamp: 2026-12-24 21:22:11
+================================================================================
+Config: CFG_RR_LAT1 | CompileExit=0 Warnings=0 | SimExit=0 | Total=65 Passed=65 Failed=0 | Status=PASS | VCD=41866 bytes
+  SimNotice:   SUMMARY | ARB_MODE=0 LAT=1 DEPTH=48 DATA=32 | Total=65 Passed=65 Failed=0 | PASS
+Config: CFG_RDPRIO_LAT2 | CompileExit=0 Warnings=0 | SimExit=0 | Total=67 Passed=67 Failed=0 | Status=PASS | VCD=43057 bytes
+  SimNotice:   SUMMARY | ARB_MODE=1 LAT=2 DEPTH=48 DATA=32 | Total=67 Passed=67 Failed=0 | PASS
+Config: CFG_WRPRIO_LAT3 | CompileExit=0 Warnings=0 | SimExit=0 | Total=63 Passed=63 Failed=0 | Status=PASS | VCD=43401 bytes
+  SimNotice:   SUMMARY | ARB_MODE=2 LAT=3 DEPTH=48 DATA=32 | Total=63 Passed=63 Failed=0 | PASS
+================================================================================
+GRAND TOTAL: Total=195 Passed=195 Failed=0 | Overall=PASS

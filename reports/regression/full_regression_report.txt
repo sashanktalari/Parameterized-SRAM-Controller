@@ -1,0 +1,16 @@
+﻿STAGE 8 - MASTER FULL REGRESSION REPORT
+Project:   Advanced Parameterized SRAM Controller
+Started:   2026-12-24 21:22:07
+Root:      D:\xilix\Advanced_SRAM_Controller
+================================================================================
+[Stage2    ] Parameterized SRAM Model         | Exit=0 | Status=PASS | Total= 509 Passed= 509 Failed=0 AssertFail=0 Warn=0 | Dur=1.971s
+[Stage3    ] Synchronous FIFO Architecture    | Exit=0 | Status=PASS | Total= 682 Passed= 682 Failed=0 AssertFail=0 Warn=0 | Dur=1.797s
+[Stage4    ] Controller FSM & Arbitration     | Exit=0 | Status=PASS | Total= 195 Passed= 195 Failed=0 AssertFail=0 Warn=0 | Dur=1.458s
+[Stage5    ] Burst Transaction Engine         | Exit=0 | Status=PASS | Total= 860 Passed= 860 Failed=0 AssertFail=0 Warn=0 | Dur=1.672s
+[Stage6    ] Complete RTL Integration         | Exit=0 | Status=PASS | Total= 501 Passed= 501 Failed=0 AssertFail=0 Warn=0 | Dur=1.583s
+[Stage7    ] Advanced Functional Verification | Exit=0 | Status=PASS | Total=4253 Passed=4253 Failed=0 AssertFail=0 Warn=0 | Dur=2.868s
+    Seeds: 0x5A170001, 0x5A170002, 0x5A170003
+[Stage8Perf] Performance Benchmark Suite      | Exit=0 | Status=PASS | Total= 165 Passed= 165 Failed=0 AssertFail=0 Warn=0 | Dur=1.502s
+================================================================================
+GRAND TOTAL: Total=7165 Passed=7165 Failed=0 AssertFail=0 Warnings=0 | Skipped=0 | Duration=13.161s | Overall=PASS
+Finished:  2026-12-24 21:22:20

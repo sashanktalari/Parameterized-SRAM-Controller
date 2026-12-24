@@ -1,0 +1,11 @@
+﻿STAGE 3 - PARAMETERIZED SYNCHRONOUS FIFO REGRESSION REPORT
+Timestamp: 2026-12-24 21:22:10
+================================================================================
+Config: CFG_DEFAULT | CompileExit=0 Warnings=0 | SimExit=0 | Total=227 Passed=227 Failed=0 | Status=PASS | VCD=82554 bytes
+  SimNotice:   SUMMARY | DATA=32 DEPTH=16 AF=14 AE=2 | Total=227 Passed=227 Failed=0 | PASS
+Config: CFG_SMALL | CompileExit=0 Warnings=0 | SimExit=0 | Total=157 Passed=157 Failed=0 | Status=PASS | VCD=48725 bytes
+  SimNotice:   SUMMARY | DATA=16 DEPTH=4 AF=3 AE=1 | Total=157 Passed=157 Failed=0 | PASS
+Config: CFG_WIDE | CompileExit=0 Warnings=0 | SimExit=0 | Total=298 Passed=298 Failed=0 | Status=PASS | VCD=150195 bytes
+  SimNotice:   SUMMARY | DATA=64 DEPTH=32 AF=28 AE=4 | Total=298 Passed=298 Failed=0 | PASS
+================================================================================
+GRAND TOTAL: Total=682 Passed=682 Failed=0 | Overall=PASS

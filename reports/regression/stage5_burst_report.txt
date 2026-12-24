@@ -1,0 +1,14 @@
+﻿STAGE 5 - BURST TRANSACTION ENGINE REGRESSION & PERFORMANCE REPORT
+Timestamp: 2026-12-24 21:22:13
+================================================================================
+Config: CFG_DEFAULT_LAT1 | CompileExit=0 Warnings=0 | SimExit=0 | Total=281 Passed=281 Failed=0 | Status=PASS | VCD=431251 bytes
+  PERF | WR1=6cyc RD1=8cyc | WR16=66cyc (4.12 cyc/beat) | RD16=83cyc (5.19 cyc/beat) | RD16_BP=86cyc (5.38 cyc/beat)
+  SimNotice:   SUMMARY | DATA=32 DEPTH=256 LAT=1 FIFO=8 | Total=281 Passed=281 Failed=0 | PASS
+Config: CFG_NONPOW2_LAT2 | CompileExit=0 Warnings=0 | SimExit=0 | Total=285 Passed=285 Failed=0 | Status=PASS | VCD=378227 bytes
+  PERF | WR1=6cyc RD1=9cyc | WR16=66cyc (4.12 cyc/beat) | RD16=99cyc (6.19 cyc/beat) | RD16_BP=102cyc (6.38 cyc/beat)
+  SimNotice:   SUMMARY | DATA=16 DEPTH=48 LAT=2 FIFO=4 | Total=285 Passed=285 Failed=0 | PASS
+Config: CFG_WIDE_LAT3 | CompileExit=0 Warnings=0 | SimExit=0 | Total=294 Passed=294 Failed=0 | Status=PASS | VCD=619239 bytes
+  PERF | WR1=6cyc RD1=10cyc | WR16=66cyc (4.12 cyc/beat) | RD16=115cyc (7.19 cyc/beat) | RD16_BP=118cyc (7.38 cyc/beat)
+  SimNotice:   SUMMARY | DATA=64 DEPTH=128 LAT=3 FIFO=8 | Total=294 Passed=294 Failed=0 | PASS
+================================================================================
+GRAND TOTAL: Total=860 Passed=860 Failed=0 | Overall=PASS

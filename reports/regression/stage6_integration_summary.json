@@ -1,0 +1,46 @@
+﻿{
+    "stage":  "Stage 6 - Complete RTL Integration",
+    "timestamp":  "2026-12-24T21:22:15.7705154+05:30",
+    "total_tests":  501,
+    "total_passed":  501,
+    "total_failed":  0,
+    "overall":  "PASS",
+    "configs":  [
+                    {
+                        "config":  "CFG_DEFAULT_32B_256_LAT1",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  165,
+                        "passed":  165,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_top_default.vcd",
+                        "vcd_bytes":  242615
+                    },
+                    {
+                        "config":  "CFG_SMALL_16B_48_LAT2",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  171,
+                        "passed":  171,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_top_small.vcd",
+                        "vcd_bytes":  206899
+                    },
+                    {
+                        "config":  "CFG_WIDE_64B_128_LAT3",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  165,
+                        "passed":  165,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_top_wide.vcd",
+                        "vcd_bytes":  316863
+                    }
+                ]
+}

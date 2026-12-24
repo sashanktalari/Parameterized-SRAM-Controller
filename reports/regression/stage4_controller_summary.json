@@ -1,0 +1,46 @@
+﻿{
+    "stage":  "Stage 4 - SRAM Controller FSM \u0026 Arbitration",
+    "timestamp":  "2026-12-24T21:22:12.4793003+05:30",
+    "total_tests":  195,
+    "total_passed":  195,
+    "total_failed":  0,
+    "overall":  "PASS",
+    "configs":  [
+                    {
+                        "config":  "CFG_RR_LAT1",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  65,
+                        "passed":  65,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_fsm_rr_lat1.vcd",
+                        "vcd_bytes":  41866
+                    },
+                    {
+                        "config":  "CFG_RDPRIO_LAT2",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  67,
+                        "passed":  67,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_fsm_rdprio_lat2.vcd",
+                        "vcd_bytes":  43057
+                    },
+                    {
+                        "config":  "CFG_WRPRIO_LAT3",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  63,
+                        "passed":  63,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_fsm_wrprio_lat3.vcd",
+                        "vcd_bytes":  43401
+                    }
+                ]
+}

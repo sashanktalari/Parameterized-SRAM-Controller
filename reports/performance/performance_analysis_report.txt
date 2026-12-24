@@ -1,0 +1,48 @@
+﻿STAGE 8 - PERFORMANCE ANALYSIS REPORT (SIMULATED MEASUREMENTS)
+Timestamp: 2026-12-24 21:22:19
+Measurement Start: rising edge of cmd_valid && cmd_ready handshake
+Measurement End:   WR = rising edge of burst_done; RD = last host beat & !busy
+Note: All numbers are measured in Icarus Verilog 12.0 RTL simulation (not derived formulas).
+================================================================================
+
+Config: CFG_DEFAULT_32B_256_LAT1 | DATA=32 DEPTH=256 LAT=1 FIFO=8 ARB=0 | Checks=55/55 Warnings=0 Status=PASS
+  Scenario    Beats  Cycles   Cyc/Beat   Beats/Cyc   Bytes/Cyc   Idle   Stall
+  WR_1            1       6       6.00       0.167        0.67      5       0
+  RD_1            1       8       8.00       0.125        0.50      6       0
+  WR_4            4      18       4.50       0.222        0.89     14       0
+  WR_8            8      34       4.25       0.235        0.94     26       0
+  WR_16          16      66       4.12       0.242        0.97     50       0
+  RD_4            4      23       5.75       0.174        0.70     15       0
+  RD_8            8      43       5.38       0.186        0.74     27       0
+  RD_16          16      83       5.19       0.193        0.77     51       0
+  RD_16_BP       16      86       5.38       0.186        0.74     37      24
+  WR_16_BP       16      94       5.88       0.170        0.68     78      14
+
+Config: CFG_SMALL_16B_48_LAT2 | DATA=16 DEPTH=48 LAT=2 FIFO=4 ARB=1 | Checks=55/55 Warnings=0 Status=PASS
+  Scenario    Beats  Cycles   Cyc/Beat   Beats/Cyc   Bytes/Cyc   Idle   Stall
+  WR_1            1       6       6.00       0.167        0.33      5       0
+  RD_1            1       9       9.00       0.111        0.22      7       0
+  WR_4            4      18       4.50       0.222        0.44     14       0
+  WR_8            8      34       4.25       0.235        0.47     26       0
+  WR_16          16      66       4.12       0.242        0.48     50       0
+  RD_4            4      27       6.75       0.148        0.30     19       0
+  RD_8            8      51       6.38       0.157        0.31     35       0
+  RD_16          16      99       6.19       0.162        0.32     67       0
+  RD_16_BP       16     102       6.38       0.157        0.31     45      32
+  WR_16_BP       16      94       5.88       0.170        0.34     78      14
+
+Config: CFG_WIDE_64B_128_LAT3 | DATA=64 DEPTH=128 LAT=3 FIFO=8 ARB=2 | Checks=55/55 Warnings=0 Status=PASS
+  Scenario    Beats  Cycles   Cyc/Beat   Beats/Cyc   Bytes/Cyc   Idle   Stall
+  WR_1            1       6       6.00       0.167        1.33      5       0
+  RD_1            1      10      10.00       0.100        0.80      8       0
+  WR_4            4      18       4.50       0.222        1.78     14       0
+  WR_8            8      34       4.25       0.235        1.88     26       0
+  WR_16          16      66       4.12       0.242        1.94     50       0
+  RD_4            4      31       7.75       0.129        1.03     23       0
+  RD_8            8      59       7.38       0.136        1.08     43       0
+  RD_16          16     115       7.19       0.139        1.11     83       0
+  RD_16_BP       16     118       7.38       0.136        1.08     69      24
+  WR_16_BP       16      94       5.88       0.170        1.36     78      14
+
+================================================================================
+GRAND TOTAL CHECKS: Total=165 Passed=165 Failed=0 | Overall=PASS

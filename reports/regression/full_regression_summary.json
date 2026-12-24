@@ -1,0 +1,189 @@
+﻿{
+    "project":  "Advanced Parameterized SRAM Controller",
+    "stage":  "Stage 8 - Master Automated Full Regression",
+    "started":  "2026-12-24T21:22:07.0692592+05:30",
+    "ended":  "2026-12-24T21:22:20.2304084+05:30",
+    "duration_sec":  13.161,
+    "total_checks":  7165,
+    "total_passed":  7165,
+    "total_failed":  0,
+    "assert_failed":  0,
+    "compile_warnings":  0,
+    "skipped_count":  0,
+    "skipped_stages":  [
+
+                       ],
+    "overall":  "PASS",
+    "stages":  [
+                   {
+                       "stage_id":  "Stage2",
+                       "stage_name":  "Parameterized SRAM Model",
+                       "script":  "scripts/run_stage2_sram.ps1",
+                       "exit_code":  0,
+                       "status":  "PASS",
+                       "report_status":  "PASS",
+                       "total_checks":  509,
+                       "passed":  509,
+                       "failed":  0,
+                       "assert_failed":  0,
+                       "compile_warnings":  0,
+                       "failed_configs":  [
+
+                                          ],
+                       "seeds":  [
+
+                                 ],
+                       "started":  "2026-12-24T21:22:07.1394280+05:30",
+                       "ended":  "2026-12-24T21:22:09.1102549+05:30",
+                       "duration_sec":  1.971,
+                       "json_report":  "reports/regression/stage2_sram_summary.json",
+                       "console_log":  "reports/regression/full_run_stage2.log"
+                   },
+                   {
+                       "stage_id":  "Stage3",
+                       "stage_name":  "Synchronous FIFO Architecture",
+                       "script":  "scripts/run_stage3_fifo.ps1",
+                       "exit_code":  0,
+                       "status":  "PASS",
+                       "report_status":  "PASS",
+                       "total_checks":  682,
+                       "passed":  682,
+                       "failed":  0,
+                       "assert_failed":  0,
+                       "compile_warnings":  0,
+                       "failed_configs":  [
+
+                                          ],
+                       "seeds":  [
+
+                                 ],
+                       "started":  "2026-12-24T21:22:09.2737752+05:30",
+                       "ended":  "2026-12-24T21:22:11.0712162+05:30",
+                       "duration_sec":  1.797,
+                       "json_report":  "reports/regression/stage3_fifo_summary.json",
+                       "console_log":  "reports/regression/full_run_stage3.log"
+                   },
+                   {
+                       "stage_id":  "Stage4",
+                       "stage_name":  "Controller FSM \u0026 Arbitration",
+                       "script":  "scripts/run_stage4_controller.ps1",
+                       "exit_code":  0,
+                       "status":  "PASS",
+                       "report_status":  "PASS",
+                       "total_checks":  195,
+                       "passed":  195,
+                       "failed":  0,
+                       "assert_failed":  0,
+                       "compile_warnings":  0,
+                       "failed_configs":  [
+
+                                          ],
+                       "seeds":  [
+
+                                 ],
+                       "started":  "2026-12-24T21:22:11.0841211+05:30",
+                       "ended":  "2026-12-24T21:22:12.5423117+05:30",
+                       "duration_sec":  1.458,
+                       "json_report":  "reports/regression/stage4_controller_summary.json",
+                       "console_log":  "reports/regression/full_run_stage4.log"
+                   },
+                   {
+                       "stage_id":  "Stage5",
+                       "stage_name":  "Burst Transaction Engine",
+                       "script":  "scripts/run_stage5_burst.ps1",
+                       "exit_code":  0,
+                       "status":  "PASS",
+                       "report_status":  "PASS",
+                       "total_checks":  860,
+                       "passed":  860,
+                       "failed":  0,
+                       "assert_failed":  0,
+                       "compile_warnings":  0,
+                       "failed_configs":  [
+
+                                          ],
+                       "seeds":  [
+
+                                 ],
+                       "started":  "2026-12-24T21:22:12.5548326+05:30",
+                       "ended":  "2026-12-24T21:22:14.2264808+05:30",
+                       "duration_sec":  1.672,
+                       "json_report":  "reports/regression/stage5_burst_summary.json",
+                       "console_log":  "reports/regression/full_run_stage5.log"
+                   },
+                   {
+                       "stage_id":  "Stage6",
+                       "stage_name":  "Complete RTL Integration",
+                       "script":  "scripts/run_stage6_integration.ps1",
+                       "exit_code":  0,
+                       "status":  "PASS",
+                       "report_status":  "PASS",
+                       "total_checks":  501,
+                       "passed":  501,
+                       "failed":  0,
+                       "assert_failed":  0,
+                       "compile_warnings":  0,
+                       "failed_configs":  [
+
+                                          ],
+                       "seeds":  [
+
+                                 ],
+                       "started":  "2026-12-24T21:22:14.2461578+05:30",
+                       "ended":  "2026-12-24T21:22:15.8292530+05:30",
+                       "duration_sec":  1.583,
+                       "json_report":  "reports/regression/stage6_integration_summary.json",
+                       "console_log":  "reports/regression/full_run_stage6.log"
+                   },
+                   {
+                       "stage_id":  "Stage7",
+                       "stage_name":  "Advanced Functional Verification",
+                       "script":  "scripts/run_stage7_advanced_verify.ps1",
+                       "exit_code":  0,
+                       "status":  "PASS",
+                       "report_status":  "PASS",
+                       "total_checks":  4253,
+                       "passed":  4253,
+                       "failed":  0,
+                       "assert_failed":  0,
+                       "compile_warnings":  0,
+                       "failed_configs":  [
+
+                                          ],
+                       "seeds":  [
+                                     "0x5A170001",
+                                     "0x5A170002",
+                                     "0x5A170003"
+                                 ],
+                       "started":  "2026-12-24T21:22:15.8387416+05:30",
+                       "ended":  "2026-12-24T21:22:18.7068592+05:30",
+                       "duration_sec":  2.868,
+                       "json_report":  "reports/regression/stage7_advanced_verification_summary.json",
+                       "console_log":  "reports/regression/full_run_stage7.log"
+                   },
+                   {
+                       "stage_id":  "Stage8Perf",
+                       "stage_name":  "Performance Benchmark Suite",
+                       "script":  "scripts/run_performance_analysis.ps1",
+                       "exit_code":  0,
+                       "status":  "PASS",
+                       "report_status":  "PASS",
+                       "total_checks":  165,
+                       "passed":  165,
+                       "failed":  0,
+                       "assert_failed":  0,
+                       "compile_warnings":  0,
+                       "failed_configs":  [
+
+                                          ],
+                       "seeds":  [
+
+                                 ],
+                       "started":  "2026-12-24T21:22:18.7201163+05:30",
+                       "ended":  "2026-12-24T21:22:20.2224081+05:30",
+                       "duration_sec":  1.502,
+                       "json_report":  "reports/performance/performance_summary.json",
+                       "console_log":  "reports/regression/full_run_perf.log"
+                   }
+               ]
+}

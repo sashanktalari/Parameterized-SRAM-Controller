@@ -1,0 +1,14 @@
+﻿STAGE 2 - PARAMETERIZED SRAM MODEL REGRESSION REPORT
+Timestamp: 2026-12-24 21:22:07
+================================================================================
+Config: CFG_DEFAULT | CompileExit=0 Warnings=0 | SimExit=0 | Total=111 Passed=111 Failed=0 | Status=PASS | VCD=44625 bytes
+  SimNotice:   SUMMARY | DATA=32 ADDR=8 DEPTH=256 LAT=1 | Total=111 Passed=111 Failed=0 | PASS
+Config: CFG_SMALL_NONPOW2_LAT2 | CompileExit=0 Warnings=0 | SimExit=0 | Total=123 Passed=123 Failed=0 | Status=PASS | VCD=39692 bytes
+  SimNotice:   SUMMARY | DATA=16 ADDR=6 DEPTH=50 LAT=2 | Total=123 Passed=123 Failed=0 | PASS
+Config: CFG_WIDE_LAT3 | CompileExit=0 Warnings=0 | SimExit=0 | Total=157 Passed=157 Failed=0 | Status=PASS | VCD=65141 bytes
+  SimNotice:   SUMMARY | DATA=64 ADDR=7 DEPTH=128 LAT=3 | Total=157 Passed=157 Failed=0 | PASS
+Config: CFG_INIT_HEX | CompileExit=0 Warnings=0 | SimExit=0 | Total=118 Passed=118 Failed=0 | Status=PASS | VCD=46198 bytes
+  SimNotice: WARNING: rtl/memory/sram_model.v:196: $readmemh(simulation/programs/sram_init_demo.hex): Not enough words in the file for the requested range [0:15].
+  SimNotice:   SUMMARY | DATA=32 ADDR=4 DEPTH=16 LAT=1 | Total=118 Passed=118 Failed=0 | PASS
+================================================================================
+GRAND TOTAL: Total=509 Passed=509 Failed=0 | Overall=PASS

@@ -1,0 +1,372 @@
+﻿{
+    "stage":  "Stage 8 - Performance Analysis",
+    "timestamp":  "2026-12-24T21:22:20.1639952+05:30",
+    "measurement_start":  "rising edge of cmd_valid \u0026\u0026 cmd_ready",
+    "measurement_end":  "WR: burst_done edge; RD: final rd_data_valid \u0026\u0026 rd_data_ready \u0026 !busy",
+    "total_checks":  165,
+    "total_passed":  165,
+    "total_failed":  0,
+    "overall":  "PASS",
+    "configs":  [
+                    {
+                        "config":  "CFG_DEFAULT_32B_256_LAT1",
+                        "data_width":  32,
+                        "mem_depth":  256,
+                        "read_latency":  1,
+                        "fifo_depth":  8,
+                        "arb_mode":  0,
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_checks":  55,
+                        "passed":  55,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_perf_default.vcd",
+                        "vcd_bytes":  162542,
+                        "log_path":  "reports/performance/perf_default.log",
+                        "metrics":  [
+                                        {
+                                            "scenario":  "WR_1",
+                                            "beats":  1,
+                                            "total_cycles":  6,
+                                            "cyc_per_beat":  6,
+                                            "beats_per_cyc":  0.167,
+                                            "bytes_per_cyc":  0.67,
+                                            "idle_cycles":  5,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_1",
+                                            "beats":  1,
+                                            "total_cycles":  8,
+                                            "cyc_per_beat":  8,
+                                            "beats_per_cyc":  0.125,
+                                            "bytes_per_cyc":  0.5,
+                                            "idle_cycles":  6,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_4",
+                                            "beats":  4,
+                                            "total_cycles":  18,
+                                            "cyc_per_beat":  4.5,
+                                            "beats_per_cyc":  0.222,
+                                            "bytes_per_cyc":  0.89,
+                                            "idle_cycles":  14,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_8",
+                                            "beats":  8,
+                                            "total_cycles":  34,
+                                            "cyc_per_beat":  4.25,
+                                            "beats_per_cyc":  0.235,
+                                            "bytes_per_cyc":  0.94,
+                                            "idle_cycles":  26,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_16",
+                                            "beats":  16,
+                                            "total_cycles":  66,
+                                            "cyc_per_beat":  4.12,
+                                            "beats_per_cyc":  0.242,
+                                            "bytes_per_cyc":  0.97,
+                                            "idle_cycles":  50,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_4",
+                                            "beats":  4,
+                                            "total_cycles":  23,
+                                            "cyc_per_beat":  5.75,
+                                            "beats_per_cyc":  0.174,
+                                            "bytes_per_cyc":  0.7,
+                                            "idle_cycles":  15,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_8",
+                                            "beats":  8,
+                                            "total_cycles":  43,
+                                            "cyc_per_beat":  5.38,
+                                            "beats_per_cyc":  0.186,
+                                            "bytes_per_cyc":  0.74,
+                                            "idle_cycles":  27,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_16",
+                                            "beats":  16,
+                                            "total_cycles":  83,
+                                            "cyc_per_beat":  5.19,
+                                            "beats_per_cyc":  0.193,
+                                            "bytes_per_cyc":  0.77,
+                                            "idle_cycles":  51,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_16_BP",
+                                            "beats":  16,
+                                            "total_cycles":  86,
+                                            "cyc_per_beat":  5.38,
+                                            "beats_per_cyc":  0.186,
+                                            "bytes_per_cyc":  0.74,
+                                            "idle_cycles":  37,
+                                            "stall_cycles":  24
+                                        },
+                                        {
+                                            "scenario":  "WR_16_BP",
+                                            "beats":  16,
+                                            "total_cycles":  94,
+                                            "cyc_per_beat":  5.88,
+                                            "beats_per_cyc":  0.17,
+                                            "bytes_per_cyc":  0.68,
+                                            "idle_cycles":  78,
+                                            "stall_cycles":  14
+                                        }
+                                    ]
+                    },
+                    {
+                        "config":  "CFG_SMALL_16B_48_LAT2",
+                        "data_width":  16,
+                        "mem_depth":  48,
+                        "read_latency":  2,
+                        "fifo_depth":  4,
+                        "arb_mode":  1,
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_checks":  55,
+                        "passed":  55,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_perf_small.vcd",
+                        "vcd_bytes":  145916,
+                        "log_path":  "reports/performance/perf_small.log",
+                        "metrics":  [
+                                        {
+                                            "scenario":  "WR_1",
+                                            "beats":  1,
+                                            "total_cycles":  6,
+                                            "cyc_per_beat":  6,
+                                            "beats_per_cyc":  0.167,
+                                            "bytes_per_cyc":  0.33,
+                                            "idle_cycles":  5,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_1",
+                                            "beats":  1,
+                                            "total_cycles":  9,
+                                            "cyc_per_beat":  9,
+                                            "beats_per_cyc":  0.111,
+                                            "bytes_per_cyc":  0.22,
+                                            "idle_cycles":  7,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_4",
+                                            "beats":  4,
+                                            "total_cycles":  18,
+                                            "cyc_per_beat":  4.5,
+                                            "beats_per_cyc":  0.222,
+                                            "bytes_per_cyc":  0.44,
+                                            "idle_cycles":  14,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_8",
+                                            "beats":  8,
+                                            "total_cycles":  34,
+                                            "cyc_per_beat":  4.25,
+                                            "beats_per_cyc":  0.235,
+                                            "bytes_per_cyc":  0.47,
+                                            "idle_cycles":  26,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_16",
+                                            "beats":  16,
+                                            "total_cycles":  66,
+                                            "cyc_per_beat":  4.12,
+                                            "beats_per_cyc":  0.242,
+                                            "bytes_per_cyc":  0.48,
+                                            "idle_cycles":  50,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_4",
+                                            "beats":  4,
+                                            "total_cycles":  27,
+                                            "cyc_per_beat":  6.75,
+                                            "beats_per_cyc":  0.148,
+                                            "bytes_per_cyc":  0.3,
+                                            "idle_cycles":  19,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_8",
+                                            "beats":  8,
+                                            "total_cycles":  51,
+                                            "cyc_per_beat":  6.38,
+                                            "beats_per_cyc":  0.157,
+                                            "bytes_per_cyc":  0.31,
+                                            "idle_cycles":  35,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_16",
+                                            "beats":  16,
+                                            "total_cycles":  99,
+                                            "cyc_per_beat":  6.19,
+                                            "beats_per_cyc":  0.162,
+                                            "bytes_per_cyc":  0.32,
+                                            "idle_cycles":  67,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_16_BP",
+                                            "beats":  16,
+                                            "total_cycles":  102,
+                                            "cyc_per_beat":  6.38,
+                                            "beats_per_cyc":  0.157,
+                                            "bytes_per_cyc":  0.31,
+                                            "idle_cycles":  45,
+                                            "stall_cycles":  32
+                                        },
+                                        {
+                                            "scenario":  "WR_16_BP",
+                                            "beats":  16,
+                                            "total_cycles":  94,
+                                            "cyc_per_beat":  5.88,
+                                            "beats_per_cyc":  0.17,
+                                            "bytes_per_cyc":  0.34,
+                                            "idle_cycles":  78,
+                                            "stall_cycles":  14
+                                        }
+                                    ]
+                    },
+                    {
+                        "config":  "CFG_WIDE_64B_128_LAT3",
+                        "data_width":  64,
+                        "mem_depth":  128,
+                        "read_latency":  3,
+                        "fifo_depth":  8,
+                        "arb_mode":  2,
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_checks":  55,
+                        "passed":  55,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_perf_wide.vcd",
+                        "vcd_bytes":  210666,
+                        "log_path":  "reports/performance/perf_wide.log",
+                        "metrics":  [
+                                        {
+                                            "scenario":  "WR_1",
+                                            "beats":  1,
+                                            "total_cycles":  6,
+                                            "cyc_per_beat":  6,
+                                            "beats_per_cyc":  0.167,
+                                            "bytes_per_cyc":  1.33,
+                                            "idle_cycles":  5,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_1",
+                                            "beats":  1,
+                                            "total_cycles":  10,
+                                            "cyc_per_beat":  10,
+                                            "beats_per_cyc":  0.1,
+                                            "bytes_per_cyc":  0.8,
+                                            "idle_cycles":  8,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_4",
+                                            "beats":  4,
+                                            "total_cycles":  18,
+                                            "cyc_per_beat":  4.5,
+                                            "beats_per_cyc":  0.222,
+                                            "bytes_per_cyc":  1.78,
+                                            "idle_cycles":  14,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_8",
+                                            "beats":  8,
+                                            "total_cycles":  34,
+                                            "cyc_per_beat":  4.25,
+                                            "beats_per_cyc":  0.235,
+                                            "bytes_per_cyc":  1.88,
+                                            "idle_cycles":  26,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "WR_16",
+                                            "beats":  16,
+                                            "total_cycles":  66,
+                                            "cyc_per_beat":  4.12,
+                                            "beats_per_cyc":  0.242,
+                                            "bytes_per_cyc":  1.94,
+                                            "idle_cycles":  50,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_4",
+                                            "beats":  4,
+                                            "total_cycles":  31,
+                                            "cyc_per_beat":  7.75,
+                                            "beats_per_cyc":  0.129,
+                                            "bytes_per_cyc":  1.03,
+                                            "idle_cycles":  23,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_8",
+                                            "beats":  8,
+                                            "total_cycles":  59,
+                                            "cyc_per_beat":  7.38,
+                                            "beats_per_cyc":  0.136,
+                                            "bytes_per_cyc":  1.08,
+                                            "idle_cycles":  43,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_16",
+                                            "beats":  16,
+                                            "total_cycles":  115,
+                                            "cyc_per_beat":  7.19,
+                                            "beats_per_cyc":  0.139,
+                                            "bytes_per_cyc":  1.11,
+                                            "idle_cycles":  83,
+                                            "stall_cycles":  0
+                                        },
+                                        {
+                                            "scenario":  "RD_16_BP",
+                                            "beats":  16,
+                                            "total_cycles":  118,
+                                            "cyc_per_beat":  7.38,
+                                            "beats_per_cyc":  0.136,
+                                            "bytes_per_cyc":  1.08,
+                                            "idle_cycles":  69,
+                                            "stall_cycles":  24
+                                        },
+                                        {
+                                            "scenario":  "WR_16_BP",
+                                            "beats":  16,
+                                            "total_cycles":  94,
+                                            "cyc_per_beat":  5.88,
+                                            "beats_per_cyc":  0.17,
+                                            "bytes_per_cyc":  1.36,
+                                            "idle_cycles":  78,
+                                            "stall_cycles":  14
+                                        }
+                                    ]
+                    }
+                ]
+}

@@ -1,0 +1,11 @@
+﻿STAGE 6 - COMPLETE RTL INTEGRATION REGRESSION REPORT
+Timestamp: 2026-12-24 21:22:14
+================================================================================
+Config: CFG_DEFAULT_32B_256_LAT1 | CompileExit=0 Warnings=0 | SimExit=0 | Total=165 Passed=165 Failed=0 | Status=PASS | VCD=242615 bytes
+  SimNotice:   SUMMARY | DATA=32 DEPTH=256 LAT=1 FIFO=8 | Total=165 Passed=165 Failed=0 | PASS
+Config: CFG_SMALL_16B_48_LAT2 | CompileExit=0 Warnings=0 | SimExit=0 | Total=171 Passed=171 Failed=0 | Status=PASS | VCD=206899 bytes
+  SimNotice:   SUMMARY | DATA=16 DEPTH=48 LAT=2 FIFO=4 | Total=171 Passed=171 Failed=0 | PASS
+Config: CFG_WIDE_64B_128_LAT3 | CompileExit=0 Warnings=0 | SimExit=0 | Total=165 Passed=165 Failed=0 | Status=PASS | VCD=316863 bytes
+  SimNotice:   SUMMARY | DATA=64 DEPTH=128 LAT=3 FIFO=8 | Total=165 Passed=165 Failed=0 | PASS
+================================================================================
+GRAND TOTAL: Total=501 Passed=501 Failed=0 | Overall=PASS

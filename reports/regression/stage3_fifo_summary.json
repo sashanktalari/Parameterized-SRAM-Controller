@@ -1,0 +1,46 @@
+﻿{
+    "stage":  "Stage 3 - Parameterized Synchronous FIFO",
+    "timestamp":  "2026-12-24T21:22:11.0042619+05:30",
+    "total_tests":  682,
+    "total_passed":  682,
+    "total_failed":  0,
+    "overall":  "PASS",
+    "configs":  [
+                    {
+                        "config":  "CFG_DEFAULT",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  227,
+                        "passed":  227,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sync_fifo_cfg_default.vcd",
+                        "vcd_bytes":  82554
+                    },
+                    {
+                        "config":  "CFG_SMALL",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  157,
+                        "passed":  157,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sync_fifo_cfg_small.vcd",
+                        "vcd_bytes":  48725
+                    },
+                    {
+                        "config":  "CFG_WIDE",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  298,
+                        "passed":  298,
+                        "failed":  0,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sync_fifo_cfg_wide.vcd",
+                        "vcd_bytes":  150195
+                    }
+                ]
+}

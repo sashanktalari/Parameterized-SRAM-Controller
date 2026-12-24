@@ -1,0 +1,62 @@
+﻿{
+    "stage":  "Stage 7 - Advanced Functional Verification",
+    "timestamp":  "2026-12-24T21:22:18.6487404+05:30",
+    "total_tests":  4253,
+    "total_passed":  4253,
+    "total_failed":  0,
+    "assert_failed":  0,
+    "overall":  "PASS",
+    "configs":  [
+                    {
+                        "config":  "CFG_DEFAULT_32B_256_LAT1",
+                        "seed":  "0x5A170001",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  1547,
+                        "passed":  1547,
+                        "failed":  0,
+                        "assert_failed":  0,
+                        "coverage_bins":  "34/34",
+                        "coverage_pct":  100,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_adv_default.vcd",
+                        "vcd_bytes":  2950496,
+                        "log_path":  "reports/regression/stage7_adv_default.log"
+                    },
+                    {
+                        "config":  "CFG_SMALL_16B_48_LAT2",
+                        "seed":  "0x5A170002",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  1228,
+                        "passed":  1228,
+                        "failed":  0,
+                        "assert_failed":  0,
+                        "coverage_bins":  "34/34",
+                        "coverage_pct":  100,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_adv_small.vcd",
+                        "vcd_bytes":  2179913,
+                        "log_path":  "reports/regression/stage7_adv_small.log"
+                    },
+                    {
+                        "config":  "CFG_WIDE_64B_128_LAT3",
+                        "seed":  "0x5A170003",
+                        "compile_exit":  0,
+                        "compile_warnings":  0,
+                        "sim_exit":  0,
+                        "total_tests":  1478,
+                        "passed":  1478,
+                        "failed":  0,
+                        "assert_failed":  0,
+                        "coverage_bins":  "34/34",
+                        "coverage_pct":  100,
+                        "status":  "PASS",
+                        "vcd_path":  "simulation/waveforms/sram_controller_adv_wide.vcd",
+                        "vcd_bytes":  3873757,
+                        "log_path":  "reports/regression/stage7_adv_wide.log"
+                    }
+                ]
+}

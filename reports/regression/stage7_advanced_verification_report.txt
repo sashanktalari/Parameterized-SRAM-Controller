@@ -1,0 +1,38 @@
+﻿STAGE 7 - ADVANCED FUNCTIONAL VERIFICATION REPORT
+Timestamp: 2026-12-24 21:22:16
+================================================================================
+Config: CFG_DEFAULT_32B_256_LAT1 | Seed=0x5A170001 | CompileExit=0 Warnings=0 | SimExit=0 | Total=1547 Passed=1547 Failed=0 AssertFail=0 | Cov=34/34 (100%) | Status=PASS | VCD=2950496 bytes
+    COVERAGE | Bins=34/34 (100.0%) | FSM_mask=0xff BST_mask=0x3f
+    [INVESTIGATION D15] WR beats committed before rst=3 / 12 (rest aborted)
+    COV_TXN  | WR=73 RD=94 | RND_TXN=108 RND_ERR=9 RND_RST=3 | SRAM_WR=611 SRAM_RD=860
+    COV_LEN  | L1=14 L2=9 L4=21 L8=11 L16=33 OTHER=79
+    COV_ADDR | Z0=20 Z1=3 LAST=4 END_MEM=7
+    COV_STRB | ZERO=105 ALL=261 SINGLE=176 MIXED=88
+    COV_FIFO | WRF=267 WRE=5200 RDF=34 RDE=6621 | RD_BP=407 WR_BP=250 RD_HOLD=404
+    COV_RST  | IDLE=11 ACT_WR=3 ACT_RD=2 | REC_ERR=11 REC_RST=7
+    COV_ERR  | OOR=0 BND=10 LEN=3 PROTO=1
+    COV_SEQ  | WW=31 RR=52 WR=42 RW=41
+Config: CFG_SMALL_16B_48_LAT2 | Seed=0x5A170002 | CompileExit=0 Warnings=0 | SimExit=0 | Total=1228 Passed=1228 Failed=0 AssertFail=0 | Cov=34/34 (100%) | Status=PASS | VCD=2179913 bytes
+    COVERAGE | Bins=34/34 (100.0%) | FSM_mask=0xff BST_mask=0x3f
+    [INVESTIGATION D15] WR beats committed before rst=3 / 12 (rest aborted)
+    COV_TXN  | WR=61 RD=80 | RND_TXN=99 RND_ERR=12 RND_RST=9 | SRAM_WR=495 SRAM_RD=597
+    COV_LEN  | L1=12 L2=16 L4=22 L8=8 L16=16 OTHER=67
+    COV_ADDR | Z0=17 Z1=6 LAST=4 END_MEM=10
+    COV_STRB | ZERO=105 ALL=213 SINGLE=182 MIXED=0
+    COV_FIFO | WRF=693 WRE=4389 RDF=25 RDE=5641 | RD_BP=445 WR_BP=680 RD_HOLD=441
+    COV_RST  | IDLE=21 ACT_WR=2 ACT_RD=5 | REC_ERR=13 REC_RST=13
+    COV_ERR  | OOR=4 BND=8 LEN=6 PROTO=1
+    COV_SEQ  | WW=25 RR=44 WR=36 RW=35
+Config: CFG_WIDE_64B_128_LAT3 | Seed=0x5A170003 | CompileExit=0 Warnings=0 | SimExit=0 | Total=1478 Passed=1478 Failed=0 AssertFail=0 | Cov=34/34 (100%) | Status=PASS | VCD=3873757 bytes
+    COVERAGE | Bins=34/34 (100.0%) | FSM_mask=0xff BST_mask=0x3f
+    [INVESTIGATION D15] WR beats committed before rst=3 / 12 (rest aborted)
+    COV_TXN  | WR=75 RD=83 | RND_TXN=99 RND_ERR=12 RND_RST=9 | SRAM_WR=687 SRAM_RD=794
+    COV_LEN  | L1=11 L2=18 L4=18 L8=12 L16=36 OTHER=63
+    COV_ADDR | Z0=29 Z1=2 LAST=4 END_MEM=8
+    COV_STRB | ZERO=115 ALL=328 SINGLE=130 MIXED=142
+    COV_FIFO | WRF=353 WRE=6426 RDF=32 RDE=8209 | RD_BP=390 WR_BP=334 RD_HOLD=388
+    COV_RST  | IDLE=22 ACT_WR=4 ACT_RD=2 | REC_ERR=14 REC_RST=13
+    COV_ERR  | OOR=0 BND=9 LEN=7 PROTO=1
+    COV_SEQ  | WW=31 RR=39 WR=44 RW=43
+================================================================================
+GRAND TOTAL: Total=4253 Passed=4253 Failed=0 AssertFail=0 | Overall=PASS
